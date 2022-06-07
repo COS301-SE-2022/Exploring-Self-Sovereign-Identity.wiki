@@ -36,19 +36,30 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 
 ## 4.2.	Requirements
 Functional
-* R1. The SSI-System shall enable Holders to manage their personal data.
-  * R1.1. The SSI-System shall allow Holders to expose specific data to a requesting party.
-  * R1.2. The SSI-System shall allow Holders to deny access to specific data requested from a party.
-  * R1.3. The SSI-System shall allow Holders to revoke access to already exposed data.
-  * R1.4. The SSI-System shall allow Holders to increase exposure of data to requesting parties.
-  * R1.5. The SSI-System shall allow Holders to create an avatar for their identity.
-* R2. The SSI-System shall enable Institutes to use our API resources to implement the system.
-  * R2.1. The SSI-System shall allow Institutes to initialize sessions to link the Holder’s app to their platform.
-  * R2.1. The SSI-System shall allow Institutes to manage the type of data needed to give the Holders meaning.
-* R3. The SSI-System shall provide a cloud API
-  * R3.1. The SSI-System shall provide OTP validation through the API.
-  * R3.2. The SSI-System shall provide OTP initialization through the API.
-  * R3.3. The SSI-System shall provide sessions to link to the API.
+* R1. The SSI-System shall allow Users to manage their data.
+    * R1.1. The SSI-System shall allow Users to register with biometric data.
+    * R1.2. The SSI-System shall allow Users to login with biometric data.
+    * R1.3. The SSI-System shall allow Users to approve requests for stored and encrypted-data.
+    * R1.4. The SSI-System shall allow Users to deny requests for stored and encrypted-data.
+    * R1.5. The SSI-System shall allow Users to update stored encrypted-data.
+        * R1.5.1. The SSI-System shall allow Users to edit stored attribute values.
+        * R1.5.2. The SSI-System shall allow Users to add and store attributes.
+        * R1.5.3. The SSI-System shall allow Users to remove stored attributes.
+
+* R2. The SSI-System shall allow Institutes/organizations to manage their credentials.
+    * R2.1. The SSI-System shall allow Organizations to register credentials.
+    * R2.2. The SSI-System shall allow Organizations to manage credential templates.
+        * R2.2.1. The SSI-System shall allow Organizations to add attributes within credentials.
+        * R2.2.2. The SSI-System shall allow Organizations to remove attributes within credentials.
+
+* R3. The SSI-System shall allow data requests.
+    * R3.1. The SSI-System shall allow Organizations to request data.
+    * R3.2. The SSI-System shall allow Users to request data.
+
+* R4. The SSI-System shall allow User-Organization authentication.
+    * R4.1. The SSI-System shall allow Organizations to create sessions.
+    * R4.2. The SSI-System shall allow Users to join sessions.
+    * R4.3. The SSI-System shall allow data requests through sessions.
 
 Non-Functional
   * NF1. The SSI-System shall be hosted on Azure.
