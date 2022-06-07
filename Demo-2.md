@@ -83,7 +83,7 @@ Non-Functional
 ## 1. Blockchain layer
 This is a decentralized system where SSI is stored and managed, this gives individuals control of their digital identities and ensure that it does not 
 depend on any centralized authority and can never be taken away.
-## 2.Session Subsystem
+## 2. Session Subsystem
 This subsystem will handle the issuer and verifier portal and session for managing the entity 
 ## 3. Mobile Subsystem
 This is where the Holders will interact with their data.
