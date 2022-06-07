@@ -12,11 +12,11 @@ R2. The SSI-System shall allow Institutes/organizations to manage their credenti
     R2.1. The SSI-System shall allow Organizations to register credentials. <br><br>&nbsp;&nbsp;&nbsp;&nbsp;
     R2.2. The SSI-System shall allow Organizations to manage credential templates. <br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         R2.2.1. The SSI-System shall allow Organizations to add attributes within credentials. <br><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        R2.2.2. The SSI-System shall allow Organizations to remove attributes within credentials. <br><br>
+        R2.2.2. The SSI-System shall allow Organizations to remove attributes within credentials. <br><br><br>
 
 R3. The SSI-System shall allow data requests. <br><br>&nbsp;&nbsp;&nbsp;&nbsp;
     R3.1. The SSI-System shall allow Organizations to request data. <br><br>&nbsp;&nbsp;&nbsp;&nbsp;
-    R3.2. The SSI-System shall allow Users to request data. <br><br>
+    R3.2. The SSI-System shall allow Users to request data. <br><br><br>
 
 R4. The SSI-System shall allow User-Organization authentication. <br><br>&nbsp;&nbsp;&nbsp;&nbsp;
     R4.1. The SSI-System shall allow Organizations to create sessions. <br><br>&nbsp;&nbsp;&nbsp;&nbsp;
