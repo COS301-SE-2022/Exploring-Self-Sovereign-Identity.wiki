@@ -6,9 +6,11 @@
 The SSI system will act as a steppingstone into the world of digital identities, allowing users to have full control over their online assets. Digital Identities will be linked to users using real-world properties (such as biometrics) which will only allow the legitimate user access to their information. The legitimate user will also have control over the information made available to the public. The main purpose of the project is to explore the world and use cases around SSI and come up with exciting ideas to solve it.
 
 # 2.	Class Diagrams
-
+## Demo 1
 ![image](https://user-images.githubusercontent.com/100567494/168190688-125b74bc-0624-440e-a4bc-3591c14142a5.png)
 ![image](https://user-images.githubusercontent.com/100567494/168190793-88a6d1d7-46bb-4b5e-8720-d56527842c24.png)
+
+## Demo 2
 
 # 3.	User Characteristics
 
@@ -24,7 +26,7 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 # 4.	Functional Requirements
 
 ## 4.1.	Use Cases
-
+### Demo 1
 ### UCD1:
 ![image](https://user-images.githubusercontent.com/100567494/168191126-08b6d497-4821-46d2-8638-9ebc498443af.png)
 
@@ -33,6 +35,17 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 
 ### UCD3:
 ![image](https://user-images.githubusercontent.com/100567494/168191209-a87c0479-3e0d-461b-95fc-53b9d03b02e0.png)
+
+### Demo 2
+### UCD1:
+
+### UCD2:
+
+### UCD3:
+
+### UCD4:
+
+### UCD5:
 
 ## 4.2.	Requirements
 Functional
