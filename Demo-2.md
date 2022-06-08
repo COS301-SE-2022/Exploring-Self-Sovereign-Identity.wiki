@@ -41,12 +41,16 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 ![Use Case 1_ Demo 2 (2)](https://user-images.githubusercontent.com/100567494/172468455-7deaee57-2bd8-4751-a59e-9dc9b75d3f4e.jpeg)
 
 ### UCD2:
+![Use Case 2_ Demo 2](https://user-images.githubusercontent.com/100567494/172570786-a0f3c2bb-6c1e-4838-8e4c-b6cc2d3f58c9.jpeg)
 
 ### UCD3:
+![Use Case 3_ Demo 2](https://user-images.githubusercontent.com/100567494/172571513-023fa115-9b17-45b5-b362-696f9b4d45a4.jpeg)
 
 ### UCD4:
 
 ### UCD5:
+
+### UCD6:
 
 ## 4.2.	Requirements
 Functional
