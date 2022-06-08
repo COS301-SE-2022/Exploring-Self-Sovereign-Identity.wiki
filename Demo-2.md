@@ -34,7 +34,7 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 ![image](https://user-images.githubusercontent.com/100567494/168191172-ed2ea2ac-8bad-4697-ad7a-43790cfc10c6.png)
 
 ### UCD3:
-![image](https://user-images.githubusercontent.com/100567494/168191209-a87c0479-3e0d-461b-95fc-53b9d03b02e0.png)
+![Use Case 3](https://user-images.githubusercontent.com/100567494/172572408-9e119604-c4af-4d35-afd8-98f8b5c6e24e.jpeg)
 
 ### Demo 2
 ### UCD1:
