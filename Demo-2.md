@@ -46,11 +46,6 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 ### UCD3: Issuer views Past and Pending Transactions
 ![Use Case 3_ Demo 2](https://user-images.githubusercontent.com/100567494/172571513-023fa115-9b17-45b5-b362-696f9b4d45a4.jpeg)
 
-### UCD4: 
-
-### UCD5:
-
-### UCD6:
 
 ## 4.2.	Requirements
 Functional
