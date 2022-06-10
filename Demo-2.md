@@ -13,12 +13,22 @@ The SSI system will act as a steppingstone into the world of digital identities,
 ## Demo 2
 
 # 3.	User Characteristics
-
+## Demo 1
 ## 3.1.	Holder
 Holders will be the owners of the digital identities. Holders will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data (like biometrics).
 
 ## 3.2.	Institute
 The Institute can manage what the identity is (like add/remove attributes). Institutes will have unique codes to distinguish from each other and prevent fraudulent claims which are linked to domains. The Institutes will be able to implement functionality from our API and effortlessly incorporate our system into theirs to allow a smooth and easy transition for any interested users.
+
+## 3.3.	Verifier (to be expanded)
+Verifiers are 3rd party users that will be able to lookup the affiliation on an identity to ensure its validity.
+
+## Demo 2
+## 3.1.	Issuer
+Issuers will be the owners of the digital identities. Issuers will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data in the form of biometrics. Fingerprint biometrics will be used at this stage of the project, but further expansion into retinal and face recognition is proposed. 
+
+## 3.2.	Organization
+The Organization can manage what the identity is (like add/remove attributes). Organizations will have unique codes to distinguish from each other and prevent fraudulent claims which are linked to domains. The Organizations will be able to implement functionality from our API and effortlessly incorporate our system into theirs to allow a smooth and easy transition for any interested users. The binding between the Issuer and Organization will exist in the form of a contract with the user's signature, a basic foundation for Smart Contracts that will be introduced at a later stage. 
 
 ## 3.3.	Verifier (to be expanded)
 Verifiers are 3rd party users that will be able to lookup the affiliation on an identity to ensure its validity.
