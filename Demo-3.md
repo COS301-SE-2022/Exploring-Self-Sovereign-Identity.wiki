@@ -111,3 +111,14 @@ This sub-system will integrate the parties that will be the issuer institutions 
 # 6.	Trace-ability Matrix
 
 ![image](https://user-images.githubusercontent.com/100567494/168192022-c01935ac-c169-4a51-b9c8-52b76496c604.png)
+
+# 7. Technology Requirements
+
+
+# 8. Technical Installation Manual 
+
+# 9. User Manual 
+
+# 10. Coding Standard 
+
+# 11. Quality Requirements
