@@ -1,0 +1,113 @@
+# 1.	Introduction
+
+## 1.1.	Abbreviations
+### 1.1.1.	Self-Sovereign Identity – SSI
+
+The SSI system will act as a steppingstone into the world of digital identities, allowing users to have full control over their online assets. Digital Identities will be linked to users using real-world properties (such as biometrics) which will only allow the legitimate user access to their information. The legitimate user will also have control over the information made available to the public. The main purpose of the project is to explore the world and use cases around SSI and come up with exciting ideas to solve it.
+
+# 2.	Class Diagrams
+## Demo 1
+![image](https://user-images.githubusercontent.com/100567494/168190688-125b74bc-0624-440e-a4bc-3591c14142a5.png)
+![image](https://user-images.githubusercontent.com/100567494/168190793-88a6d1d7-46bb-4b5e-8720-d56527842c24.png)
+
+## Demo 2
+
+# 3.	User Characteristics
+## Demo 1
+## 3.1.	Holder
+Holders will be the owners of the digital identities. Holders will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data (like biometrics).
+
+## 3.2.	Institute
+The Institute can manage what the identity is (like add/remove attributes). Institutes will have unique codes to distinguish from each other and prevent fraudulent claims which are linked to domains. The Institutes will be able to implement functionality from our API and effortlessly incorporate our system into theirs to allow a smooth and easy transition for any interested users.
+
+## 3.3.	Verifier (to be expanded)
+Verifiers are 3rd party users that will be able to lookup the affiliation on an identity to ensure its validity.
+
+## Demo 2
+## 3.1.	Issuer
+Issuers will be the owners of the digital identities. Issuers will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data in the form of biometrics. Fingerprint biometrics will be used at this stage of the project, but further expansion into retinal and face recognition is proposed. 
+
+## 3.2.	Organization
+The Organization can manage what the identity is (like add/remove attributes). Organizations will have unique codes to distinguish from each other and prevent fraudulent claims which are linked to domains. The Organizations will be able to implement functionality from our API and effortlessly incorporate our system into theirs to allow a smooth and easy transition for any interested users. The binding between the Issuer and Organization will exist in the form of a contract with the user's signature, a basic foundation for Smart Contracts that will be introduced at a later stage. 
+
+## 3.3.	Verifier (to be expanded)
+Verifiers are 3rd party users that will be able to lookup the affiliation on an identity to ensure its validity.
+
+# 4.	Functional Requirements
+
+## 4.1.	Use Cases
+### Demo 1
+### UCD1: SSI Registration
+![image](https://user-images.githubusercontent.com/100567494/168191126-08b6d497-4821-46d2-8638-9ebc498443af.png)
+
+### UCD2: Consent and Control of Issuer Data
+![image](https://user-images.githubusercontent.com/100567494/168191172-ed2ea2ac-8bad-4697-ad7a-43790cfc10c6.png)
+
+### UCD3: Identities held by Issuer
+![Use Case 3](https://user-images.githubusercontent.com/100567494/172572408-9e119604-c4af-4d35-afd8-98f8b5c6e24e.jpeg)
+
+### Demo 2
+### UCD1 & UCD2: Issuer Login/Registers on SSI System with Biometrics 
+![Use Case 1_ Demo 2 (2)](https://user-images.githubusercontent.com/100567494/172468455-7deaee57-2bd8-4751-a59e-9dc9b75d3f4e.jpeg)
+
+### UCD3 & UCD4: Issuer views and edits Profile Page
+![Use Case 2_ Demo 2](https://user-images.githubusercontent.com/100567494/172570786-a0f3c2bb-6c1e-4838-8e4c-b6cc2d3f58c9.jpeg)
+
+### UCD5: Issuer views Past and Pending Transactions
+![Use Case 3_ Demo 2](https://user-images.githubusercontent.com/100567494/172571513-023fa115-9b17-45b5-b362-696f9b4d45a4.jpeg)
+
+
+## 4.2.	Requirements
+Functional
+* R1. The SSI-System shall allow Users to manage their data.
+    * R1.1. The SSI-System shall allow Users to register with biometric data.
+    * R1.2. The SSI-System shall allow Users to login with biometric data.
+    * R1.3. The SSI-System shall allow Users to approve requests for stored and encrypted-data.
+    * R1.4. The SSI-System shall allow Users to deny requests for stored and encrypted-data.
+    * R1.5. The SSI-System shall allow Users to update stored encrypted-data.
+        * R1.5.1. The SSI-System shall allow Users to edit stored attribute values.
+        * R1.5.2. The SSI-System shall allow Users to add and store attributes.
+        * R1.5.3. The SSI-System shall allow Users to remove stored attributes.
+
+* R2. The SSI-System shall allow Institutes/organizations to manage their credentials.
+    * R2.1. The SSI-System shall allow Organizations to register credentials.
+    * R2.2. The SSI-System shall allow Organizations to manage credential templates.
+        * R2.2.1. The SSI-System shall allow Organizations to add attributes within credentials.
+        * R2.2.2. The SSI-System shall allow Organizations to remove attributes within credentials.
+
+* R3. The SSI-System shall allow data requests.
+    * R3.1. The SSI-System shall allow Organizations to request data.
+    * R3.2. The SSI-System shall allow Users to request data.
+
+* R4. The SSI-System shall allow User-Organization authentication.
+    * R4.1. The SSI-System shall allow Organizations to create sessions.
+    * R4.2. The SSI-System shall allow Users to join sessions.
+    * R4.3. The SSI-System shall allow data requests through sessions.
+
+Non-Functional
+  * NF1. The SSI-System shall be hosted on Azure.
+  * NF2. The SSI-System shall store identity data in a decentralized manner.
+
+	
+## 4.3.	Subsystems
+## 1. Blockchain layer
+This is a decentralized system where SSI is stored and managed, this gives individuals control of their digital identities and ensure that it does not 
+depend on any centralized authority and can never be taken away.
+## 2. Session Subsystem
+This subsystem will handle the issuer and verifier portal and session for managing the entity 
+## 3. Mobile Subsystem
+This is where the Holders will interact with their data.
+## 4. 3rd Party Integration
+This sub-system will integrate the parties that will be the issuer institutions and verifier
+
+# 5. Quality Requirements
+* The software must accommodate for secure storage of user info and certificates
+* The software must be scalable for a large user base
+* The software must be able to retrieve data at reasonable speeds
+* The software must be straight to the point and easy for the user with no prior blockchain knowledge to use
+* The software must be easily accessible from anywhere
+* The software must be reliable in fetching the correct user data
+
+# 6.	Trace-ability Matrix
+
+![image](https://user-images.githubusercontent.com/100567494/168192022-c01935ac-c169-4a51-b9c8-52b76496c604.png)
