@@ -10,7 +10,6 @@ The SSI system will act as a steppingstone into the world of digital identities,
 ![image](https://user-images.githubusercontent.com/100567494/168190688-125b74bc-0624-440e-a4bc-3591c14142a5.png)
 ![image](https://user-images.githubusercontent.com/100567494/168190793-88a6d1d7-46bb-4b5e-8720-d56527842c24.png)
 
-## Demo 2
 
 # 3.	User Characteristics
 ## Demo 1
@@ -56,6 +55,12 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 ### UCD5: Issuer views Past and Pending Transactions
 ![Use Case 3_ Demo 2](https://user-images.githubusercontent.com/100567494/172571513-023fa115-9b17-45b5-b362-696f9b4d45a4.jpeg)
 
+### Demo 3
+### UCD1: Issuer Modifies Data with Smart Contract & Blockchain
+
+### UCD2: Issuer Changes Permissions Data with Smart Contract & Blockchain
+
+### UCD3: Issuer interacts with Organization (via Smart Contract) on the Blockchain
 
 ## 4.2.	Requirements
 Functional
