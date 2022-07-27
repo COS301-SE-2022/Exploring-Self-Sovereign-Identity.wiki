@@ -106,6 +106,7 @@ This is where the Holders will interact with their data.
 This sub-system will integrate the parties that will be the issuer institutions and verifier
 
 # 5. Quality Requirements
+## Demo 1
 * The software must accommodate for secure storage of user info and certificates
 * The software must be scalable for a large user base
 * The software must be able to retrieve data at reasonable speeds
@@ -113,7 +114,62 @@ This sub-system will integrate the parties that will be the issuer institutions 
 * The software must be easily accessible from anywhere
 * The software must be reliable in fetching the correct user data
 
-# 6.	Trace-ability Matrix
+## Demo 2
+a. Security
+* A core requirement is that of data and identity security. The system must only allow access to sensitive data through use of a decryption key, which can only be accessed via biometric data (thus unique to each user).
+* Data transfers over the internet should be secure, thus HTTPS protocol with TLS should be used on Layer 4.
+
+b. Reliability
+* Since data is linked to biometrics, the chance for data loss is limited to the user losing their biometric identity (nearly impossible).
+* The decryption needs to validate successful data decryption to ensure no invalid data is transmitted. Thus a value will be stored and tested each time data is decrypted.
+
+c. Availability
+* Since having access to your data anywhere and anytime is crucial, the system should have an ideal uptime of between 95%-99%.
+
+d. Scalability
+* The decentralized version of the app will allow high scalability, however at its current centralized state, it should be able to allow at least 20 requests per minute.
+
+e. Portability
+* The SSI app/system needs to be used interchangeably between different devices for the same user, retaining the same data/functionality. 1 user with multiple supported devices should have the same functionality on each separate device.
+* Since the app/system will be a cloud hosted service, it will be available/usable/installable on devices with internet connection. Thus the app will be 100% available to anyone with internet access and supported devices.
+
+f. Usability
+* The system gives a user full control of their data and identity. This control should not overwhelm the user, but be easily and efficiently managed.
+* The system should be accessible anywhere where the user has access to internet and a smart phone (for biometric authentication).
+
+g. Compatibility
+* The system/app should not be constricted by use of different devices. Smart phones should be able to interact with different versions/brands as long as both have biometric capabilities.
+* Ensure different biometric data from different devices are interchangeable.
+
+## Demo 3 
+a. Security
+* A core requirement is that of data and identity security. The system must only allow access to sensitive data through use of a decryption key, which can only be accessed via biometric data (thus unique to each user).
+* Data transfers over the internet should be secure, thus HTTPS protocol with TLS should be used on Layer 4.
+
+b. Reliability
+* Since data is linked to biometrics, the chance for data loss is limited to the user losing their biometric identity (nearly impossible).
+* The decryption needs to validate successful data decryption to ensure no invalid data is transmitted. Thus a value will be stored and tested each time data is decrypted.
+
+c. Availability
+* Since having access to your data anywhere and anytime is crucial, the system should have an ideal uptime of between 95%-99%.
+
+d. Scalability
+* The decentralized version of the app allows high scalability, where its previous centralized state, allowed for at least 20 requests per minute.
+
+e. Portability
+* The SSI app/system needs to be used interchangeably between different devices for the same user, retaining the same data/functionality. One user with multiple supported devices should have the same functionality on each separate device.
+* Since the app/system will be a cloud hosted service, it will be available/usable/installable on devices with internet connection. Thus the app will be 100% available to anyone with internet access and supported devices.
+
+f. Usability
+* The system gives a user full control of their data and identity. This control should not overwhelm the user, but be easily and efficiently managed.
+* The system should be accessible anywhere where the user has access to internet and a smart phone (for biometric authentication).
+
+g. Compatibility
+* The system/app should not be constricted by use of different devices. Smart phones should be able to interact with different versions/brands as long as both have biometric capabilities.
+* Ensure different biometric data from different devices are interchangeable.
+
+
+# 6. Trace-ability Matrix
 
 ![image](https://user-images.githubusercontent.com/100567494/168192022-c01935ac-c169-4a51-b9c8-52b76496c604.png)
 
