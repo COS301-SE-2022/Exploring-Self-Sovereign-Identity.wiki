@@ -181,6 +181,16 @@ g. Compatibility
 
 # 7. Technology Requirements
 
+## User
+* The user will be able to access the SSI system and application via PC, Desktop, tablet and smart phone
+* Since the system is decentralized, it has no device-specific requirements to support the system, aside from an internet connection. 
+
+## Developer
+* A developer wishing to run the system in their local environment must have a computer that can run the API, Front-end application, Smart Contract and 
+  test blockchain (Sufficient memory and computing power) 
+* An IDE such as Visual Studio is the recommended environment to set-up the repository
+* See Technical Installation Guide for more specific requirements
+
 
 # 8. Technical Installation Manual 
 
