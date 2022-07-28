@@ -56,11 +56,17 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 ![Use Case 3_ Demo 2](https://user-images.githubusercontent.com/100567494/172571513-023fa115-9b17-45b5-b362-696f9b4d45a4.jpeg)
 
 ### Demo 3
-### UCD1: Issuer Modifies Data with Smart Contract & Blockchain
+### UCD1 & UCD2: Issuer Login/Registers on SSI System with Biometrics
+![image](https://user-images.githubusercontent.com/100567494/181521864-ea6442e0-2f89-42a9-bb02-3bc40abbc6e2.png)
 
-### UCD2: Issuer Changes Permissions Data with Smart Contract & Blockchain
+### UCD3 & UCD4: Issuer views and edits Profile Page
+![image](https://user-images.githubusercontent.com/100567494/181521995-26bc25aa-3c00-493b-b223-694d350263fd.png)
 
-### UCD3: Issuer interacts with Organization (via Smart Contract) on the Blockchain
+### UCD5: Issuer views Past and Pending Transactions
+![image](https://user-images.githubusercontent.com/100567494/181522093-104c0e34-52ca-4246-acb0-7b6d0d754c05.png)
+
+### UCD6: Issuer sets permissions for data sharing 
+![image](https://user-images.githubusercontent.com/100567494/181521491-3f76ad91-4f38-4ed2-ab48-6ac37507201e.png)
 
 ## 4.2.	Requirements
 Functional
