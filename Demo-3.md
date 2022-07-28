@@ -178,8 +178,15 @@ g. Compatibility
 
 # 8. Technical Installation Manual 
 
+[Technical Installation Manual](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9209061/Technical.Installation.Manual.pdf)
+
 # 9. User Manual 
 
-# 10. Coding Standard 
+[User Manual](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9209064/User.Manual.pdf)
+
+
+# 10. Coding Standards
+
+[Coding Standards Document](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9209091/Coding.Standards.Document.pdf)
 
 
