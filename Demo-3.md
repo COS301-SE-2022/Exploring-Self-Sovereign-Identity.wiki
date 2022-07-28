@@ -148,32 +148,39 @@ g. Compatibility
 * Ensure different biometric data from different devices are interchangeable.
 
 ## Demo 3 
+![image](https://user-images.githubusercontent.com/100567494/181603146-1351699a-a319-4e52-acdd-bf48765d25d2.png)
+
 a. Security
 * A core requirement is that of data and identity security. The system must only allow access to sensitive data through use of a decryption key, which can only be accessed via biometric data (thus unique to each user).
 * Data transfers over the internet should be secure, thus HTTPS protocol with TLS should be used on Layer 4.
+* The Ethereum blockchain is heavily secured and has experienced only four large scale attacks in its long history. Recovery from these breaches was efficient, with minimal data loss. 
 
 b. Reliability
 * Since data is linked to biometrics, the chance for data loss is limited to the user losing their biometric identity (nearly impossible).
 * The decryption needs to validate successful data decryption to ensure no invalid data is transmitted. Thus a value will be stored and tested each time data is decrypted.
+* The Ethereum blockchain is reliable by nature, as seen by the uptime and very few attacks and issues. 
 
 c. Availability
-* Since having access to your data anywhere and anytime is crucial, the system should have an ideal uptime of between 95%-99%.
+* The Ethereum Blockchain on which the system is based has an uptime of 100%. The high uptime can be attributed to decentralization and security. Decentralization ensures availability of the blockchain in many instances, simultaneously. Ethereum, as one of the older cryptocurrencies, is well-known by developers, allowing them to plan for and solve unforeseen issues before they occur. 
 
 d. Scalability
 * The decentralized version of the app allows high scalability, where its previous centralized state, allowed for at least 20 requests per minute.
+* Ethereum Blockchain allows for 30 transactions per second
 
 e. Portability
 * The SSI app/system needs to be used interchangeably between different devices for the same user, retaining the same data/functionality. One user with multiple supported devices should have the same functionality on each separate device.
 * Since the app/system will be a cloud hosted service, it will be available/usable/installable on devices with internet connection. Thus the app will be 100% available to anyone with internet access and supported devices.
+* The blockchain is also accessible to anyone using the app, via the Smart Contract, set up for that purpose. The Decentralization of the app and Ethereum itself contributes to its portability. 
 
 f. Usability
-* The system gives a user full control of their data and identity. This control should not overwhelm the user, but be easily and efficiently managed.
+* The system gives a user full control of their data and identity. This control should not overwhelm the user but be easily and efficiently managed.
 * The system should be accessible anywhere where the user has access to internet and a smart phone (for biometric authentication).
+* The user does not have to understand blockchain or deal with the technicalities surrounding Ethereum. They can simply transact and the system handles the complexities. 
 
 g. Compatibility
 * The system/app should not be constricted by use of different devices. Smart phones should be able to interact with different versions/brands as long as both have biometric capabilities.
 * Ensure different biometric data from different devices are interchangeable.
-
+	
 
 # 6. Trace-ability Matrix
 
