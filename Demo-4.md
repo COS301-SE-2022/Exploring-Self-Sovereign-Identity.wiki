@@ -68,6 +68,10 @@ Credential Authorities are 3rd party users that will be able to lookup the affil
 ### UCD6: Issuer sets permissions for data sharing 
 ![image](https://user-images.githubusercontent.com/100567494/181521491-3f76ad91-4f38-4ed2-ab48-6ac37507201e.png)
 
+### Demo 4
+### UCD1: Interaction with data Marketplace
+![Use Case 6_ Demo 2](https://user-images.githubusercontent.com/100567494/193156476-f945c3ab-980a-4cf1-a567-29d2626c2e07.png)
+
 ## 4.2.	Requirements
 Functional
 * R1. The SSI-System shall allow Users to manage their data.
