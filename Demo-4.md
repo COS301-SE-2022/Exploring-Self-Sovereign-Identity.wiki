@@ -253,7 +253,8 @@ g. Compatibility
 
 # 10. Coding Standards
 
-[Coding Standards Document](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9209091/Coding.Standards.Document.pdf)
+
+[Coding Standards](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9682504/Coding.Standards.-.Code.of.Duty.SSI.pdf)
 
 # 11. Architectural Structural Design & Requirements 
 
