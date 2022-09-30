@@ -262,10 +262,10 @@ g. Compatibility
 
 [Architectural Structural Design & Requirements](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9682518/Architectural.Structural.Design.Requirements.-.Code.of.Duty.SSI.pdf)
 
-# 11. Deployment Model 
+# 12. Deployment Model 
 
 [Deployment Model](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9679464/Deployment.Model.-.Code.of.Duty.SSI.pdf)
 
-# 11. Literature Review 
+# 13. Literature Review 
 
 [Literature Review](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9679466/Literature.Review.-.Code.of.Duty.Exploring.SSI.pdf)
