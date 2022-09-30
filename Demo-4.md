@@ -244,11 +244,13 @@ g. Compatibility
 
 # 8. Technical Installation Manual 
 
-[Technical Installation Manual](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9209061/Technical.Installation.Manual.pdf)
+[Technical Installation Manual](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9682521/Technical.Installation.Manual.pdf)
+
 
 # 9. User Manual 
 
-[User Manual](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9209064/User.Manual.pdf)
+
+[User Manual](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9682519/User.Manual.pdf)
 
 
 # 10. Coding Standards
@@ -258,7 +260,7 @@ g. Compatibility
 
 # 11. Architectural Structural Design & Requirements 
 
-[Architectural Structural Design & Requirements](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9679450/Architectural.Structural.Design.Requirements.-.Code.of.Duty.SSI.pdf)
+[Architectural Structural Design & Requirements](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9682518/Architectural.Structural.Design.Requirements.-.Code.of.Duty.SSI.pdf)
 
 # 11. Deployment Model 
 
