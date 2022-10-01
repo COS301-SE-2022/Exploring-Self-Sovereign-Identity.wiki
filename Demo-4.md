@@ -269,3 +269,7 @@ g. Compatibility
 # 13. Literature Review 
 
 [Literature Review](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9679466/Literature.Review.-.Code.of.Duty.Exploring.SSI.pdf)
+
+# 14. Testing Standards
+
+[Testing Standards](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9691261/Testing.Standards.pdf)
