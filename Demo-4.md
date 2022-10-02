@@ -272,4 +272,4 @@ g. Compatibility
 
 # 14. Testing Standards
 
-[Testing Standards](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9691261/Testing.Standards.pdf)
+[Testing Standards](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9691928/Testing.Standards.-.Final.pdf)
