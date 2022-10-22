@@ -1,4 +1,4 @@
-#Demo 1
+# Demo 1
 # 1.	Introduction
 
 ## 1.1.	Abbreviations
@@ -79,7 +79,7 @@ This sub-system will integrate the parties that will be the issuer institutions 
 
 ![image](https://user-images.githubusercontent.com/100567494/168192022-c01935ac-c169-4a51-b9c8-52b76496c604.png)
 
-#Demo 2
+# Demo 2
 # 1.	Introduction
 
 ## 1.1.	Abbreviations
@@ -194,7 +194,7 @@ This sub-system will integrate the parties that will be the issuer institutions 
 
 ![image](https://user-images.githubusercontent.com/100567494/168192022-c01935ac-c169-4a51-b9c8-52b76496c604.png)
 
-#Demo 3
+# Demo 3
 # 1.	Introduction
 
 ## 1.1.	Abbreviations
@@ -410,7 +410,7 @@ g. Compatibility
 [Coding Standards Document](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9209091/Coding.Standards.Document.pdf)
 
 
-#Demo 4
+# Demo 4
 # 1.	Introduction
 
 ## 1.1.	Abbreviations
