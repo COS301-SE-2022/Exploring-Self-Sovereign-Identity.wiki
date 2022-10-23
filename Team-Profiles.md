@@ -2,19 +2,19 @@
 
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197061318-b241d1d2-3c2d-4357-bb28-45694f8e8369.jpg">
   
-<b>Johan Smit</b> - I am the Project Manager for our team and I worked on all aspects of the project to ensure efficient collaboration, meeting of deadlines and the fulfilment of all client requirements. Profiles: [Github](https://github.com/JohanCSmit) | [LinkedIn](https://www.linkedin.com/in/johan-smit-2aa294157) 
+<b>Johan Smit</b> - I am the Project Manager for our team and I worked on all aspects of the project to ensure efficient collaboration, meeting of deadlines and the fulfilment of all client requirements. I'm a passionate and hard-working individual with ambitions to become very technical and improve myself to become as good as I possibly can in Software Engineering! Profiles: [Github](https://github.com/JohanCSmit) | [LinkedIn](https://www.linkedin.com/in/johan-smit-2aa294157) 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062205-40d2c30c-6f55-457b-9148-8058380e8f5b.jpg">
 
-<b>Rebecca Pillay</b> - I am the Business Analyst for the team. Along with development, I was responsible for all documentation and ensuring seamless translation of client requirements to development specifications. Profiles: [Github](https://github.com/RebeccaPillay) | [LinkedIn](https://www.linkedin.com/in/rebecca-p-48b236118) 
+<b>Rebecca Pillay</b> - I am the Business Analyst for the team. Along with development, I was responsible for all documentation and ensuring seamless translation of client requirements to development specifications. I strive to be a continuous learner, sharpening my skills in all areas of software development while contributing to a better world, one line of code at a time! Profiles: [Github](https://github.com/RebeccaPillay) | [LinkedIn](https://www.linkedin.com/in/rebecca-p-48b236118) 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062487-9f177613-91ab-48a0-9b69-baa4d036573c.jpg">
 
-<b>Henri van der Grijp</b> - I am one of the developers for the team. I was responsible for the front end as a designer and UI engineer as well as related back end work. Profiles: [Github](https://github.com/H-e-n-r-i) | [LinkedIn](https://www.linkedin.com/in/henri-van-der-grijp-31a70123a/)
+<b>Henri van der Grijp</b> - I am one of the developers for the team. I was responsible for the front end as a designer and UI engineer as well as related back end work. I am a very creative and passionate individual. I love problem solving, learning new skills and am excited to explore the field of cyber security, A.I. and game development to find which balance of problem solving and creativity works best for me. Profiles: [Github](https://github.com/H-e-n-r-i) | [LinkedIn](https://www.linkedin.com/in/henri-van-der-grijp-31a70123a/)
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
