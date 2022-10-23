@@ -8,7 +8,7 @@
 <p>&nbsp;</p>
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062205-40d2c30c-6f55-457b-9148-8058380e8f5b.jpg">
 
-<b>Rebecca Pillay</b> - I am the Business Analyst for the team. Along with development, I was responsible for all documentation and ensuring seamless translation of client requirements to development specifications. I strive to be a continuous learner, sharpening my skills in all areas of software development while contributing to a better world, one line of code at a time! Profiles: [Github](https://github.com/BexyBoo17) | [LinkedIn](https://www.linkedin.com/in/rebecca-p-48b236118) 
+<b>Rebecca Pillay</b> - I am the Business Analyst for the team. Along with development, I was responsible for all documentation and ensuring seamless translation of client requirements to development specifications. I strive to be a continuous learner, sharpening my skills in all areas of software development while contributing to a better world, one line of code at a time! Profiles: [Github](https://github.com/BexyBoo17) | [LinkedIn](https://www.linkedin.com/in/rebecca-p-48b236118) | [CV](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9847350/Rebecca.Pillay.CV.pdf)
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
@@ -27,7 +27,8 @@
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062767-4b26490f-2686-44a2-92f9-8fd23c36f31c.jpg">
 
 
-<b>Mxolisi Mkanzi</b> - I am the Service and API Engineer for the team. I was responsible for developing services for our backend project and providing end points for our API. Profiles: [Github](https://github.com/MxolisiMkanzi) | [LinkedIn](https://www.linkedin.com/in/mxolisi-mkanzi-1a40bb168)
+<b>Mxolisi Mkanzi</b> - I am the Service and API Engineer for the team. I was responsible for developing services for our backend project and providing end points for our API. Profiles: [Github](https://github.com/MxolisiMkanzi) | [LinkedIn](https://www.linkedin.com/in/mxolisi-mkanzi-1a40bb168/) | [CV](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9847359/Mxolisi-Mkanzi-CV.pdf)
+
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
