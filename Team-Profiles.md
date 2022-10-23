@@ -14,7 +14,7 @@
 
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062487-9f177613-91ab-48a0-9b69-baa4d036573c.jpg">
 
-<b>Henri van der Grijp</b> - I am one of the developers for the team. I was responsible for the front end as a designer and UI engineer as well as related back end work. I am a creative, passionate and hard-working individual, who strives to become very nuanced and better myself in the computer science field. I love problem solving, learning new skills and am excited to explore the field of cyber security, A.I. and game development to find which balance of problem solving and creativity works best for me. Profiles: [Github](https://github.com/H-e-n-r-i) | [LinkedIn](https://www.linkedin.com/in/henri-van-der-grijp-31a70123a/)
+<b>Henri van der Grijp</b> - I am one of the developers for the team. I was responsible for the front end as a designer and UI engineer as well as related back end work. I am a creative, passionate and hard-working individual, who strives to become very nuanced and better myself in the Computer Science field. I love problem solving, learning new skills and am excited to explore Cyber-Security, A.I. and game development to find which balance of problem solving and creativity works best for me. Profiles: [Github](https://github.com/H-e-n-r-i) | [LinkedIn](https://www.linkedin.com/in/henri-van-der-grijp-31a70123a/)
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
