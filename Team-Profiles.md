@@ -14,13 +14,13 @@
 
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062487-9f177613-91ab-48a0-9b69-baa4d036573c.jpg">
 
-<b>Henri van der Grijp</b> - I am one of the developers for the team. I was responsible for the front end as a designer and UI engineer as well as related back end work. I am a very creative and passionate individual. I love problem solving, learning new skills and am excited to explore the field of cyber security, A.I. and game development to find which balance of problem solving and creativity works best for me. Profiles: [Github](https://github.com/H-e-n-r-i) | [LinkedIn](https://www.linkedin.com/in/henri-van-der-grijp-31a70123a/)
+<b>Henri van der Grijp</b> - I am one of the developers for the team. I was responsible for the front end as a designer and UI engineer as well as related back end work. I am a very creative and passionate individual. I am a hard-working and passionate person who strives to become very nuanced and better myself to become as great as I possibly can in the computer science field. I love problem solving, learning new skills and am excited to explore the field of cyber security, A.I. and game development to find which balance of problem solving and creativity works best for me. Profiles: [Github](https://github.com/H-e-n-r-i) | [LinkedIn](https://www.linkedin.com/in/henri-van-der-grijp-31a70123a/)
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062655-9f49bbce-8393-4f93-aa3a-b89d0751c3c8.jpg">
 
-<b>Sboniso Masilela</b> - I am one of the developers for the team. I was responsible for mostly the back end implementation. Profiles: [Github](https://github.com/10416260) | [LinkedIn](https://www.linkedin.com/in/sboniso-masilela-b0a5a335/)
+<b>Sboniso Masilela</b> - I am one of the developers for the team. I was responsible for mostly the back end implementation. I am a very dynamic and motivated Data Engineer with a great attitude of winning and striving in all I do, I’m more about solving a complex business problem rather than challenging to change the world, at this stage I’m more interested in data science models, around predictive analytics. If it takes away your peace of mind then it’s not worthy it to be part of you, that’s my philosophy. Profiles: [Github](https://github.com/10416260) | [LinkedIn](https://www.linkedin.com/in/sboniso-masilela-b0a5a335/)
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
