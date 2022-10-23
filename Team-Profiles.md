@@ -8,7 +8,7 @@
 <p>&nbsp;</p>
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062205-40d2c30c-6f55-457b-9148-8058380e8f5b.jpg">
 
-<b>Rebecca Pillay</b> - I am the Business Analyst for the team. Along with development, I was responsible for all documentation and ensuring seamless translation of client requirements to development specifications. I strive to be a continuous learner, sharpening my skills in all areas of software development while contributing to a better world, one line of code at a time! Profiles: [Github](https://github.com/RebeccaPillay) | [LinkedIn](https://www.linkedin.com/in/rebecca-p-48b236118) 
+<b>Rebecca Pillay</b> - I am the Business Analyst for the team. Along with development, I was responsible for all documentation and ensuring seamless translation of client requirements to development specifications. I strive to be a continuous learner, sharpening my skills in all areas of software development while contributing to a better world, one line of code at a time! Profiles: [Github](https://github.com/BexyBoo17) | [LinkedIn](https://www.linkedin.com/in/rebecca-p-48b236118) 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
