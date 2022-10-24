@@ -27,7 +27,7 @@
 <img align="left" width="100" src="https://user-images.githubusercontent.com/100567494/197062767-4b26490f-2686-44a2-92f9-8fd23c36f31c.jpg">
 
 
-<b>Mxolisi Mkanzi</b> - I am the Service and API Engineer for the team. I was responsible for developing services for our backend project and providing end points for our API. Profiles: [Github](https://github.com/MxolisiMkanzi) | [LinkedIn](https://www.linkedin.com/in/mxolisi-mkanzi-1a40bb168/) | [CV](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9847359/Mxolisi-Mkanzi-CV.pdf)
+<b>Mxolisi Mkanzi</b> - I am the Service and API Engineer for the team. I was responsible for developing services for our backend project and providing end points for our API. I am a final year student who is looking forward to kicking off his career path, currently possessing Software development skills  I have acquired throughout the course of my degree. These skills include: C++, Java (Springboot), c#, .Net, Python, PHP, HTML, CSS, JavaScript, Angular and Django. I also have acquired database management skills like SQL and Posgre. During my spare time I like coding and teaching myself new tech stack.        Profiles: [Github](https://github.com/MxolisiMkanzi) | [LinkedIn](https://www.linkedin.com/in/mxolisi-mkanzi-1a40bb168/) | [CV](https://github.com/COS301-SE-2022/Exploring-Self-Sovereign-Identity/files/9847359/Mxolisi-Mkanzi-CV.pdf)
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
