@@ -92,7 +92,7 @@ The SSI system will act as a steppingstone into the world of digital identities,
 ![image](https://user-images.githubusercontent.com/100567494/168190688-125b74bc-0624-440e-a4bc-3591c14142a5.png)
 ![image](https://user-images.githubusercontent.com/100567494/168190793-88a6d1d7-46bb-4b5e-8720-d56527842c24.png)
 
-## Demo 2
+## Version 2
 
 # 3.	User Characteristics
 ## Demo 1
@@ -105,7 +105,7 @@ The Institute can manage what the identity is (like add/remove attributes). Inst
 ## 3.3.	Verifier (to be expanded)
 Verifiers are 3rd party users that will be able to lookup the affiliation on an identity to ensure its validity.
 
-## Demo 2
+## Version 2
 ## 3.1.	Issuer
 Issuers will be the owners of the digital identities. Issuers will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data in the form of biometrics. Fingerprint biometrics will be used at this stage of the project, but further expansion into retinal and face recognition is proposed. 
 
@@ -118,7 +118,7 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 # 4.	Functional Requirements
 
 ## 4.1.	Use Cases
-### Demo 1
+### Version 1
 ### UCD1: SSI Registration
 ![image](https://user-images.githubusercontent.com/100567494/168191126-08b6d497-4821-46d2-8638-9ebc498443af.png)
 
@@ -128,7 +128,7 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 ### UCD3: Identities held by Issuer
 ![Use Case 3](https://user-images.githubusercontent.com/100567494/172572408-9e119604-c4af-4d35-afd8-98f8b5c6e24e.jpeg)
 
-### Demo 2
+### Version 2
 ### UCD1 & UCD2: Issuer Login/Registers on SSI System with Biometrics 
 ![Use Case 1_ Demo 2 (2)](https://user-images.githubusercontent.com/100567494/172468455-7deaee57-2bd8-4751-a59e-9dc9b75d3f4e.jpeg)
 
@@ -203,13 +203,13 @@ This sub-system will integrate the parties that will be the issuer institutions 
 The SSI system will act as a steppingstone into the world of digital identities, allowing users to have full control over their online assets. Digital Identities will be linked to users using real-world properties (such as biometrics) which will only allow the legitimate user access to their information. The legitimate user will also have control over the information made available to the public. The main purpose of the project is to explore the world and use cases around SSI and come up with exciting ideas to solve it.
 
 # 2.	Class Diagrams
-## Demo 1
+## Version 1 
 ![image](https://user-images.githubusercontent.com/100567494/168190688-125b74bc-0624-440e-a4bc-3591c14142a5.png)
 ![image](https://user-images.githubusercontent.com/100567494/168190793-88a6d1d7-46bb-4b5e-8720-d56527842c24.png)
 
 
 # 3.	User Characteristics
-## Demo 1
+## Version 1
 ## 3.1.	Holder
 Holders will be the owners of the digital identities. Holders will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data (like biometrics).
 
@@ -219,7 +219,7 @@ The Institute can manage what the identity is (like add/remove attributes). Inst
 ## 3.3.	Verifier (to be expanded)
 Verifiers are 3rd party users that will be able to lookup the affiliation on an identity to ensure its validity.
 
-## Demo 2
+## Version 2
 ## 3.1.	Issuer
 Issuers will be the owners of the digital identities. Issuers will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data in the form of biometrics. Fingerprint biometrics will be used at this stage of the project, but further expansion into retinal and face recognition is proposed. 
 
@@ -232,7 +232,7 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 # 4.	Functional Requirements
 
 ## 4.1.	Use Cases
-### Demo 1
+### Version 1
 ### UCD1: SSI Registration
 ![image](https://user-images.githubusercontent.com/100567494/168191126-08b6d497-4821-46d2-8638-9ebc498443af.png)
 
@@ -242,7 +242,7 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 ### UCD3: Identities held by Issuer
 ![Use Case 3](https://user-images.githubusercontent.com/100567494/172572408-9e119604-c4af-4d35-afd8-98f8b5c6e24e.jpeg)
 
-### Demo 2
+### Version 2
 ### UCD1 & UCD2: Issuer Login/Registers on SSI System with Biometrics 
 ![Use Case 1_ Demo 2 (2)](https://user-images.githubusercontent.com/100567494/172468455-7deaee57-2bd8-4751-a59e-9dc9b75d3f4e.jpeg)
 
@@ -252,7 +252,7 @@ Verifiers are 3rd party users that will be able to lookup the affiliation on an 
 ### UCD5: Issuer views Past and Pending Transactions
 ![Use Case 3_ Demo 2](https://user-images.githubusercontent.com/100567494/172571513-023fa115-9b17-45b5-b362-696f9b4d45a4.jpeg)
 
-### Demo 3
+### Version 3
 ### UCD1 & UCD2: Issuer Login/Registers on SSI System with Biometrics
 ![image](https://user-images.githubusercontent.com/100567494/181521864-ea6442e0-2f89-42a9-bb02-3bc40abbc6e2.png)
 
@@ -309,7 +309,7 @@ This is where the Holders will interact with their data.
 This sub-system will integrate the parties that will be the issuer institutions and verifier
 
 # 5. Quality Requirements
-## Demo 1
+## Version 1
 * The software must accommodate for secure storage of user info and certificates
 * The software must be scalable for a large user base
 * The software must be able to retrieve data at reasonable speeds
@@ -317,7 +317,7 @@ This sub-system will integrate the parties that will be the issuer institutions 
 * The software must be easily accessible from anywhere
 * The software must be reliable in fetching the correct user data
 
-## Demo 2
+## Version 2
 a. Security
 * A core requirement is that of data and identity security. The system must only allow access to sensitive data through use of a decryption key, which can only be accessed via biometric data (thus unique to each user).
 * Data transfers over the internet should be secure, thus HTTPS protocol with TLS should be used on Layer 4.
@@ -344,7 +344,7 @@ g. Compatibility
 * The system/app should not be constricted by use of different devices. Smart phones should be able to interact with different versions/brands as long as both have biometric capabilities.
 * Ensure different biometric data from different devices are interchangeable.
 
-## Demo 3 
+## Version 3 
 ![image](https://user-images.githubusercontent.com/100567494/181603146-1351699a-a319-4e52-acdd-bf48765d25d2.png)
 
 a. Security
@@ -419,13 +419,13 @@ g. Compatibility
 The SSI system will act as a steppingstone into the world of digital identities, allowing users to have full control over their online assets. Digital Identities will be linked to users using real-world properties (such as biometrics) which will only allow the legitimate user access to their information. The legitimate user will also have control over the information made available to the public. The main purpose of the project is to explore the world and use cases around SSI and come up with exciting ideas to solve it.
 
 # 2.	Class Diagrams
-## Demo 1
+## Version 1
 ![image](https://user-images.githubusercontent.com/100567494/168190688-125b74bc-0624-440e-a4bc-3591c14142a5.png)
 ![image](https://user-images.githubusercontent.com/100567494/168190793-88a6d1d7-46bb-4b5e-8720-d56527842c24.png)
 
 
 # 3.	User Characteristics
-## Demo 1
+## Version 1
 ## 3.1.	Holder
 Holders will be the owners of the digital identities. Holders will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data (like biometrics).
 
@@ -435,7 +435,7 @@ The Institute can manage what the identity is (like add/remove attributes). Inst
 ## 3.3.	Verifier (to be expanded)
 Verifiers are 3rd party users that will be able to lookup the affiliation on an identity to ensure its validity.
 
-## Demo 2, 3 & 4
+## Versions 2, 3 & 4
 ## 3.1.	Issuer
 Issuers will be the owners of the digital identities. Issuers will be able to manage identities they own, sign off (or decline) on new ones and have access to those identities and the data they possess. Identities will be linked to real-world data in the form of biometrics. Fingerprint biometrics will be used at this stage of the project, but further expansion into retinal and face recognition is proposed. 
 
@@ -448,7 +448,7 @@ Credential Authorities are 3rd party users that will be able to lookup the affil
 # 4.	Functional Requirements
 
 ## 4.1.	Use Cases
-### Demo 1
+### Version 1
 ### UCD1: SSI Registration
 ![image](https://user-images.githubusercontent.com/100567494/168191126-08b6d497-4821-46d2-8638-9ebc498443af.png)
 
@@ -458,7 +458,7 @@ Credential Authorities are 3rd party users that will be able to lookup the affil
 ### UCD3: Identities held by Issuer
 ![Use Case 3](https://user-images.githubusercontent.com/100567494/172572408-9e119604-c4af-4d35-afd8-98f8b5c6e24e.jpeg)
 
-### Demo 2
+### Version 2
 ### UCD1 & UCD2: Issuer Login/Registers on SSI System with Biometrics 
 ![Use Case 1_ Demo 2 (2)](https://user-images.githubusercontent.com/100567494/172468455-7deaee57-2bd8-4751-a59e-9dc9b75d3f4e.jpeg)
 
@@ -468,7 +468,7 @@ Credential Authorities are 3rd party users that will be able to lookup the affil
 ### UCD5: Issuer views Past and Pending Transactions
 ![Use Case 3_ Demo 2](https://user-images.githubusercontent.com/100567494/172571513-023fa115-9b17-45b5-b362-696f9b4d45a4.jpeg)
 
-### Demo 3
+### Version 3
 ### UCD1 & UCD2: Issuer Login/Registers on SSI System with Biometrics
 ![image](https://user-images.githubusercontent.com/100567494/181521864-ea6442e0-2f89-42a9-bb02-3bc40abbc6e2.png)
 
@@ -481,7 +481,7 @@ Credential Authorities are 3rd party users that will be able to lookup the affil
 ### UCD6: Issuer sets permissions for data sharing 
 ![image](https://user-images.githubusercontent.com/100567494/181521491-3f76ad91-4f38-4ed2-ab48-6ac37507201e.png)
 
-### Demo 4
+### Version 4
 ### UCD1: Interaction with data Marketplace
 ![Use Case 6_ Demo 2](https://user-images.githubusercontent.com/100567494/193156476-f945c3ab-980a-4cf1-a567-29d2626c2e07.png)
 
@@ -529,7 +529,7 @@ This is where the Holders will interact with their data in the form of sharing d
 This sub-system will integrate the parties that will be the third-party institutions and credential authorities. These institutions can use the Marketplace functionality to buy user data. 
 
 # 5. Quality Requirements
-## Demo 1
+## Version 1
 * The software must accommodate for secure storage of user info and certificates
 * The software must be scalable for a large user base
 * The software must be able to retrieve data at reasonable speeds
@@ -537,7 +537,7 @@ This sub-system will integrate the parties that will be the third-party institut
 * The software must be easily accessible from anywhere
 * The software must be reliable in fetching the correct user data
 
-## Demo 2
+## Version 2
 a. Security
 * A core requirement is that of data and identity security. The system must only allow access to sensitive data through use of a decryption key, which can only be accessed via biometric data (thus unique to each user).
 * Data transfers over the internet should be secure, thus HTTPS protocol with TLS should be used on Layer 4.
@@ -564,7 +564,7 @@ g. Compatibility
 * The system/app should not be constricted by use of different devices. Smart phones should be able to interact with different versions/brands as long as both have biometric capabilities.
 * Ensure different biometric data from different devices are interchangeable.
 
-## Demo 3 
+## Version 3 
 ![image](https://user-images.githubusercontent.com/100567494/181603146-1351699a-a319-4e52-acdd-bf48765d25d2.png)
 
 a. Security
@@ -598,7 +598,7 @@ g. Compatibility
 * The system/app should not be constricted by use of different devices. Smart phones should be able to interact with different versions/brands as long as both have biometric capabilities.
 * Ensure different biometric data from different devices are interchangeable.
 
-## Demo 4
+## Version 4
 ![image](https://user-images.githubusercontent.com/100567494/181603146-1351699a-a319-4e52-acdd-bf48765d25d2.png)
 
 a. Security
